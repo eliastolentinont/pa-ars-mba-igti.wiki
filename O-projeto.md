@@ -17,4 +17,6 @@ Outubro de 2022
 
 ## Sumário
 
+&nbsp;&nbsp;&nbsp; **[O projeto](https://github.com/eliastolentinont/pa-ars-mba-igti/wiki/O-projeto)**
 
+&nbsp;&nbsp;&nbsp; [Requisitos Funcionais e Não Funcionais](https://github.com/eliastolentinont/pa-ars-mba-igti/wiki/Requisitos-Funcionais-e-N%C3%A3o-Funcionais)
