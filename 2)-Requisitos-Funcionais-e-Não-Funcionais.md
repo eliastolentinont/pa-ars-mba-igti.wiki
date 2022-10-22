@@ -1,4 +1,4 @@
-## Requisitos Funcionais<br/> 
+## Requisitos Funcionais dos Aplicativos<br/> 
 
 > ### Permissões para o App
 > **Identificador:**	Permissões para o aplicativo<br/>
@@ -8,11 +8,77 @@
 
 > ### Identificação
 > **Identificador:**	Identificação do paciente<br/>
-> **Descrição:**	Quando abrir a tela inicial e o aplicativo não tiver o paciente cadastrado, o usuário deverá informar um código fornecido pela Clínica e sua data de nascimento, para que sejam sincronizados os dispositivos pré-cadastrados que ele irá utilizar.
+> **Descrição:**	Quando abrir a tela inicial e o aplicativo não tiver o paciente cadastrado, o usuário deverá informar um código fornecido pela Clínica e sua data de nascimento, para que sejam sincronizados os dispositivos pré-cadastrados que ele irá utilizar.<br/>
 Juntamente com os dados informados, o usuário deve concordar com os Termos de uso antes de acessar o aplicativo definitivamente.<br/>
-> **Interesses relacionados:**	RF - Atribuir Dispositivos
-
+> **Interesses relacionados:**	RF - Atribuir Dispositivos<br/>
 <br/>
+
+> ### Emparelhar
+> **Identificador:**	Emparelhar dispositivos<br/>
+> **Descrição:**	Após finalizar a identificação, o aplicativo deve emparelhar com os dispositivos antes de continuar.<br/>
+> **Interesses relacionados:**	RF – Permissões do App<br/>
+<br/>
+			
+> ### Primeiros Contatos
+> **Identificador:**	Cadastrar primeiros contatos e emergência<br/>
+> **Descrição:**	Após emparelhar com os dispositivos, o aplicativo deve abrir a tela de Contatos para que estes sejam cadastrados.<br/>
+> **Interesses relacionados:**	RF - Contatos<br/>
+<br/>
+	
+> ### Monitoramento
+> **Identificador:**	Monitoramento<br/>
+> **Descrição:**	Exibir as informações e os valores registrados pelos dispositivos de monitoramento, indicando qual o estado de saúde, sendo Estável, Alterado, ou Crítico<br/>
+> **Interesses relacionados:**	RF - Permissões para o App<br/>
+<br/>
+
+> ### Contatos
+> **Identificador:**	Cadastrar contatos e emergência<br/>
+> **Descrição:**	Cadastrar os números da Emergência e dos Contatos que serão avisados em caso de saúde Crítica e perda de conexão, sendo o máximo de 2 contatos.<br/>
+Para o número de Emergência já deve estar sugerido o 192, porém com possibilidade de alteração.<br/>
+> **Interesses relacionados:**	RF - Primeiros Contatos<br/>
+<br/>
+			
+> ### Alertas de Saúde
+> **Identificador:**	Alertar sobre anormalidade de saúde<br/>
+> **Descrição:**	Deve aparecer uma notificação em destaque caso os valores estejam na faixa Alterado ou Crítico.<br/>
+> **Interesses relacionados:**	RF - Comunicar Emergência<br/>
+<br/>
+
+> ### Alertas de Conexão
+> **Identificador:**	Alertar a perda de conexão<br/>
+> **Descrição:**	Deve aparecer uma notificação em destaque caso perca a conexão com algum dispositivo.<br/>
+> **Interesses relacionados:**	RF - Comunicar problema de Monitoramento<br/>
+<br/>
+
+> ### Comunicar Emergência
+> **Identificador:**	Comunicar Emergência<br/>
+> **Descrição:**	Deve aparecer uma notificação em destaque quando o estado de saúde estiver Crítico e este permanecendo sem intervenção do usuário por mais de 1 minuto, deve-se primeiro enviar mensagens SMS para os Contatos cadastrados e para a Clínica, além de enviar notificação para o Sistema da Clínica e ligar para a Emergência. E após finalizar a ligação com a Emergência, deve ligar para os Contatos cadastrados por ordem de cadastro.<br/>
+As ligações deverão ser por voz e para a Emergência as respostas devem seguir o treinamento sugerido pelo Ministério da Saúde* para os atendentes (
+*https://g1.globo.com/pr/parana/noticia/2019/01/07/entenda-como-deve-ser-o-atendimento-por-telefone-em-casos-de-urgencia-e-emergencia.ghtml).<br/>
+> **Interesses relacionados:**	RF - Alertas de Saúde e RF - Receber Emergência<br/>
+<br/>
+
+> ### Comunicar problema de Monitoramento
+> **Identificador:**	Comunicar problema de conexão com os dispositivos<br/>
+> **Descrição:**	Deve aparecer uma notificação em destaque caso perca a conexão com algum dispositivo e não tendo reação do usuário em 1 minuto, deve-se primeiro enviar mensagens SMS para os Contatos cadastrados e depois ligar para eles, respeitando a ordem de cadastro.<br/>
+As ligações deverão ser por voz.<br/>
+> **Interesses relacionados:**	RF - Alertas de Conexão<br/>
+<br/>
+
+> ### Agendamentos
+> **Identificador:**	Agendamentos com a Clínica.<br/>
+> **Descrição:**	Nesta tela deve ter as opções de Agendar, Alterar e Remover agendamentos de Consultas, Exames e Cirurgias, sendo que cada solicitação deve enviar uma notificação para o Sistema da Clínica e informar o usuário que deve aguardar retorno de confirmação.<br/>
+> **Interesses relacionados:**	RF – Lembretes e RF - Confirmar Agendamentos<br/>
+<br/>
+
+> ### Lembretes
+> **Identificador:**	Alertas para medicamentos e agendamentos<br/>
+> **Descrição:**	Nesta tela deve ter as opções de lembretes para o uso de medicamentos e agendamentos do usuário direto com a Clínica ou outras locais como consultórios ou exames externos por exemplo.<br/>
+O usuário deve poder configurar som de alarme e 2 avisos com antecedência para cada lembrete.<br/>
+Os agendamentos realizados pelo aplicativo, já devem constar nos lembretes automaticamente.<br/>
+> **Interesses relacionados:**	RF – Agendamentos<br/>
+<br/>
+
 
 ## Requisitos Não Funcionais<br/>
 
