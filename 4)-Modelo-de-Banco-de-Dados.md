@@ -1,4 +1,4 @@
-## Modelo de Banco de Dados
+## Análise
 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp; Para a definição do modelo de Banco de dados a ser utilizado, foi aplicado um checklist, onde é possível determinar qual o modelo mais indicado para o sistema ou para cada microsserviço.<br/>
 
@@ -11,6 +11,7 @@
 
 <br/>
 
+## Conclusão
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp; Comparando as opções desse modelo de banco de dados, temos o *MongoDB*, o *Azure Cosmos DB*, e o *DynamoDB* da AWS.<br/>
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp; Analisando o requisito disponibilidade, que foi uma premissa relacionada nos requisitos Não Funcionais, com o valor mínimo de 99,999% (5,26 minutos por ano de indisponibilidade), encontramos o Azure Cosmos DB e o DynamoDB da AWS.<br/>
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp; E ao analisar o requisito custo, o **Azure Cosmos DB** foi o escolhido pois tem o valor de US$ 23,36 ao mês contra US$ 26,14 do DynamoDB (configurações padrão).
