@@ -13,6 +13,7 @@ Outubro de 2022
 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp; E para que tudo seja feito da melhor maneira, com um custo x benefício favorável, considerando desempenho, estabilidade e robustez, faz-se necessário o desenvolvimento de um Projeto arquitetural dessa solução.
 
+Para esse projeto será considerado o desenvolvimento de um MVP para ser testado inicialmente por 5% dos pacientes da clínica, que necessitem de monitoramento, possam testar o sistema.
 <br/>
 
 ## Sumário
