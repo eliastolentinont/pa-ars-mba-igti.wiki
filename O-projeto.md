@@ -9,7 +9,7 @@ Outubro de 2022
 <br/>
 
 ## Visão Geral
-   Os executivos da Clínica **Cuidamos Bem** necessitam do desenvolvimento de um aplicativo de monitoramento remoto, em tempo real, de pacientes que têm problemas de saúde de risco ou de idosos, interligado ao seu sistema atual de gestão da clínica.
+&nbsp;&nbsp;&nbsp; Os executivos da Clínica **Cuidamos Bem** necessitam do desenvolvimento de um aplicativo de monitoramento remoto, em tempo real, de pacientes que têm problemas de saúde de risco ou de idosos, interligado ao seu sistema atual de gestão da clínica.
 
    E para que tudo seja feito da melhor maneira, com um custo x benefício favorável, considerando desempenho, estabilidade e robustez, faz-se necessário o desenvolvimento de um Projeto arquitetural dessa solução.
 
