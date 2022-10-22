@@ -1,4 +1,4 @@
-## Requisitos Funcionais<br/>
+## Requisitos Funcionais<br/> 
 
 > ### Permissões para o App
 > **Identificador:**	Permissões para o aplicativo<br/>
