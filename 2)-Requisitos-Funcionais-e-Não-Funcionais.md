@@ -191,3 +191,28 @@ Os cadastros devem conter, além da marca e do modelo, o código único de cada 
 > * Cliente
 > * Arquiteto<br/>
 <br/>
+
+## Conclusão
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; Conforme o levantamento realizado com o cliente, os Requisitos Funcionais elencados foram:
+* Permissões para o aplicativo
+* Identificação do paciente
+* Emparelhar dispositivos
+* Cadastrar primeiros contatos e emergência
+* Monitoramento
+* Cadastrar contatos e emergência
+* Alertar sobre anormalidade de saúde
+* Alertar a perda de conexão
+* Comunicar Emergência
+* Comunicar problema de conexão com os dispositivos
+* Agendamentos com a Clínica.
+* Alertas para medicamentos e agendamentos<br/>
+<br/>
+
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; E os requisitos Não Funcionais levantados apresentaram a necessidade de atenção para os seguintes atributos:
+* Desempenho
+* Compatibilidade
+* Manutenibilidade
+* Disponibilidade
+* Confiabilidade
+* Usabilidade
+* Segurança
