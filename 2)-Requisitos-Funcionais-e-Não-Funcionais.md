@@ -1,4 +1,9 @@
-## Requisitos Funcionais dos Aplicativos<br/> 
+## Conceito<br/>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; Os requisitos levantados seguem o modelo FURPS que é um acrônimo que representa um modelo para classificação de atributos de qualidade de software, conhecidos como requisitos funcionais e não-funcionais.<br/>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Esses requisitos são divididos em 5 grupos, sendo Funcionalidade, Usabilidade, Confiabilidade, Desempenho e Suportabilidade.<br/> 
+<br/> 
+
+## Requisitos Funcionais dos Aplicativos<br/>
 
 > ### Permissões para o App
 > **Identificador:**	Permissões para o aplicativo<br/>
@@ -78,6 +83,9 @@ O usuário deve poder configurar som de alarme e 2 avisos com antecedência para
 Os agendamentos realizados pelo aplicativo, já devem constar nos lembretes automaticamente.<br/>
 > **Interesses relacionados:**	RF – Agendamentos<br/>
 <br/>
+
+## Requisitos Funcionais do Sistema da Clínica<br/>
+
 
 
 ## Requisitos Não Funcionais<br/>
