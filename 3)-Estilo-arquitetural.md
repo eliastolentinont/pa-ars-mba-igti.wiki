@@ -1,4 +1,4 @@
-## Estilo arquitetural<br/>
+## Análise
 &nbsp;&nbsp;&nbsp; Para a definição do Estilo arquitetural foram considerados os seguintes aspectos relacionados aos Requisitos Funcionais:<br/>
 * **Comunicar Emergência** é uma parte crítica do sistema, pois necessita comunicar imediatamente ao sistema da Clínica o evento ocorrido;<br/>
 * **Monitoramento** necessita de alta disponibilidade para salvar os dados de monitoramento dos pacientes.<br/>
