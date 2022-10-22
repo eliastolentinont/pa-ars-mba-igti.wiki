@@ -122,13 +122,72 @@ Os cadastros devem conter, além da marca e do modelo, o código único de cada 
 > **Interesses relacionados:**	RF - Agendamentos<br/>
 <br/>
 
-
 ## Requisitos Não Funcionais<br/>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; Foi realizado junto ao cliente o levantamento sobre os requisitos não funcionais necessários para o projeto<br/>
+<br/>
 
-> **Identificador:**	Usuários simultâneos<br/>
+> ### Identificador:	Usuários simultâneos
 > **Atributos:**	Desempenho<br/>
 > **Descrição:**	Os dados de monitoramento de todos os pacientes monitorados devem ser enviados para o Banco de dados cloud, a cada 1 minuto ou a cada alteração do estado de saúde, sendo que quando ocorrer problema no envio, esses dados devem ser acumulados e adicionados no próximo envio.<br/>
 >  **Interesses relacionados:**	Nenhum<br/>
 > **Partes interessadas:**
 > * Cliente<br/>
 > * Testadores (QA (Quality assurance))<br/>
+<br/>
+
+> ### Identificador:	Plataformas Mobile
+> **Atributos:**	Compatibilidade<br/>
+> **Descrição:**	Devem ser desenvolvidos Apps para os sistemas Android e iOS<br/>
+> **Interesses relacionados:**	Nenhum<br/>
+> **Partes interessadas:**
+> * Cliente
+> * Testadores (QA)<br/>
+<br/>
+
+> ### Identificador:	Desenvolvimento
+> **Atributos:**	Manutenibilidade<br/>
+> **Descrição:**	O sistema deve ser desenvolvido em linguagens de programação consolidadas e de amplo uso, além de seguir as boas práticas como SOLID e o uso correto de Padrões arquiteturais, para que seja de fácil manutenção.<br/>
+> **Interesses relacionados:**	Nenhum<br/>
+> **Partes interessadas:**
+> * Cliente
+> * Desenvolvedores<br/>
+<br/>
+
+> ### Identificador:	Comunicar Emergência
+> **Atributos:**	Disponibilidade<br/>
+> **Descrição:**	Deve ter uma disponibilidade de 99,999% (5,26 minutos por ano de indisponibilidade) para ter uma indisponibilidade anual baixíssima.<br/>
+> **Interesses relacionados:**	Nenhum<br/>
+> **Partes interessadas:**
+> * Cliente
+> * Arquiteto
+> * Testadores (QA)<br/>
+<br/>
+
+> ### Identificador:	Entrega de Dados
+> **Atributos:**	Confiabilidade<br/>
+> **Descrição:**	Deve garantir a entrega dos eventos de avisos de Emergência por tratar-se de um item crítico.<br/>
+> **Interesses relacionados:**	Nenhum<br/>
+> **Partes interessadas:**
+> * Cliente
+> * Arquiteto
+> * Testadores (QA)<br/>
+<br/>
+
+> ### Identificador:	Interface simplificada e acessibilidade
+> **Atributos:**	Usabilidade<br/>
+> **Descrição:**	Por se tratar de um aplicativo de saúde, o seu uso deve ser facilitado, considerando também o uso por pessoas portadoras de deficiência (Acessibilidade).<br/>
+> **Interesses relacionados:**	Nenhum <br/>
+> **Partes interessadas:**
+> * Cliente
+> * Testadores (QA)
+> * Usuários<br/>
+<br/>
+
+> ### Identificador:	LGPD
+> **Atributos:**	Segurança<br/>
+> **Descrição:**	Deve-se evitar a gravação e a transação de dados sensíveis, porém caso seja necessário, utilizar criptografia para não expor esses dados.<br/>
+> **Interesses relacionados:**	Nenhum<br/>
+> **Partes interessadas:**
+> * Cliente
+> * Arquiteto<br/>
+<br/>
