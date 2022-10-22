@@ -15,8 +15,7 @@
 
 > ### Identificação
 > **Identificador:**	Identificação do paciente<br/>
-> **Descrição:**	Quando abrir a tela inicial e o aplicativo não tiver o paciente cadastrado, o usuário deverá informar um código fornecido pela Clínica e sua data de nascimento, para que sejam sincronizados os dispositivos pré-cadastrados que ele irá utilizar.<br/>
-Juntamente com os dados informados, o usuário deve concordar com os Termos de uso antes de acessar o aplicativo definitivamente.<br/>
+> **Descrição:**	No primeiro acesso deve-se solicitar autorização para acessar o Bluetooth, a Localização (GPS), Fazer chamadas telefônicas, Enviar mensagens e Exibir Notificações, sendo que o primeiro é obrigatório, e, não autorizando, o aplicativo não abre, já o segundo irá avisar que não será possível ligar para emergência e nem informar a localização ao contatos, e os demais apenas irão informar que ninguém será comunicado em caso de emergência e nem serão exibidas as notificações.<br/>
 > **Interesses relacionados:**	RF - Atribuir Dispositivos<br/>
 <br/>
 
@@ -34,7 +33,7 @@ Juntamente com os dados informados, o usuário deve concordar com os Termos de u
 	
 > ### Monitoramento
 > **Identificador:**	Monitoramento<br/>
-> **Descrição:**	Exibir as informações e os valores registrados pelos dispositivos de monitoramento, indicando qual o estado de saúde, sendo Estável, Alterado, ou Crítico<br/>
+> **Descrição:**	Exibir as informações e os valores registrados pelos dispositivos de monitoramento, indicando qual o estado de saúde, sendo Estável, Alterado, ou Crítico e também exibir histórico de monitoramento conforme filtro configurado pelo usuário.<br/>
 > **Interesses relacionados:**	RF - Permissões para o App<br/>
 <br/>
 
@@ -120,6 +119,12 @@ Os cadastros devem conter, além da marca e do modelo, o código único de cada 
 > **Identificador:**	Confirmar Agendamentos<br/>
 > **Descrição:**	Quando o aplicativo enviar um evento de agendamento, o sistema deve alertar sobre a solicitação e deixar pendente na tela de agendamentos.<br/>
 > **Interesses relacionados:**	RF - Agendamentos<br/>
+<br/>
+
+> ### Relatório de Monitoramentos
+> **Identificador:**	Ler dados de Monitoramento dos Pacientes<br/>
+> **Descrição:**	Os profissionais da saúde devem ter acesso aos dados de monitoramentos dos Pacientes.<br/>
+> **Interesses relacionados:**	RF - Monitoramento<br/>
 <br/>
 
 ## Requisitos Não Funcionais<br/>
