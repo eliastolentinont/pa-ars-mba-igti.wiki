@@ -5,6 +5,7 @@
 <br/>
 &nbsp;&nbsp;&nbsp; Desta forma é necessário que os serviços sejam separados, para que em caso de falhas não seja afetado todo o sistema.<br/>
 <br/>
+
 &nbsp;&nbsp;&nbsp; Devido essa criticidade e para evitar interrupções no serviço de Monitoramento quando forem realizadas atualizações no sistema, a solução será desenvolvida no estilo de **Microsserviços**.<br/>
 <br/>
 &nbsp;&nbsp;&nbsp; Microsserviços e um padrão que se baseia em múltiplos serviços e componentes para desenvolver uma estrutura modular, permitindo escalabilidade e independência dos módulos, que podem usar diferentes linguagens de programação.<br/>
