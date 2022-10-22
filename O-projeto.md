@@ -1,1 +1,20 @@
-Welcome to the pa-ars-mba-igti wiki!
+![Logo Cuidamos Bem](https://user-images.githubusercontent.com/97892626/195355720-b539c7a8-4ea8-43a3-beb3-b0944a00f457.png)
+# SAÚDE ONLINE
+## MONITORAMENTO REMOTO DE PACIENTES
+### Projeto Aplicado do MBA de Arquitetura de Software - IGTI
+Elias Tolentino de Almeida Neto
+Outubro de 2022
+
+***
+<br/>
+
+## Visão Geral
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; Os executivos da Clínica **Cuidamos Bem** necessitam do desenvolvimento de um aplicativo de monitoramento remoto, em tempo real, de pacientes que têm problemas de saúde de risco ou de idosos, interligado ao seu sistema atual de gestão da clínica.
+
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; E para que tudo seja feito da melhor maneira, com um custo x benefício favorável, considerando desempenho, estabilidade e robustez, faz-se necessário o desenvolvimento de um Projeto arquitetural dessa solução.
+
+<br/>
+
+## Sumário
+
+
