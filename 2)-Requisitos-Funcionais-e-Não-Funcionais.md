@@ -1,9 +1,11 @@
 ## Conceito<br/>
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp; Os requisitos levantados seguem o modelo FURPS que é um acrônimo que representa um modelo para classificação de atributos de qualidade de software, conhecidos como requisitos funcionais e não-funcionais.<br/>
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Esses requisitos são divididos em 5 grupos, sendo Funcionalidade, Usabilidade, Confiabilidade, Desempenho e Suportabilidade.<br/> 
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; Esses requisitos são divididos em 5 grupos, sendo Funcionalidade, Usabilidade, Confiabilidade, Desempenho e Suportabilidade.<br/> 
 <br/> 
 
 ## Requisitos Funcionais dos Aplicativos<br/>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; Foi realizado o levantamento com o cliente, que é a parte interessada, sobre as funcionalidades necessárias para os aplicativos.<br/>
+<br/>
 
 > ### Permissões para o App
 > **Identificador:**	Permissões para o aplicativo<br/>
@@ -85,7 +87,35 @@ Os agendamentos realizados pelo aplicativo, já devem constar nos lembretes auto
 <br/>
 
 ## Requisitos Funcionais do Sistema da Clínica<br/>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; Foi realizado o levantamento com o cliente sobre as funcionalidades necessárias para o Sistema da Clínica.<br/>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; Esses requisitos são apenas para análise da integração entre os sistemas, uma vez que as personalizações são de responsabilidade do seu desenvolvedor.<br/>
+<br/>
 
+Cadastro de Dispositivos
+Identificador:	Cadastrar Dispositivos de monitoramento
+Descrição:	Cadastrar todos os dispositivos de monitoramento para que esses possam ser atribuídos aos pacientes.
+Os cadastros devem conter, além da marca e do modelo, o código único de cada dispositivo (IMEI) e o Mac Address do Bluetooth, salvando esses dados no Banco de dados cloud.
+Interesses relacionados:	RF - Atribuir Dispositivos
+
+Atribuir Dispositivos
+Identificador:	Atribuir Dispositivos aos pacientes
+Descrição:	Atribuir os dispositivos cadastrados aos pacientes e gerar o código de acesso para o aplicativo
+Interesses relacionados:	RF - Cadastro de Dispositivos e RF - Identificação
+
+Enviar dados para cloud
+Identificador:	Enviar dados para o Banco de Dados cloud
+Descrição:	Ao atribuir os dispositivos para um paciente, os dados básicos do paciente devem ser enviados para o Banco de dados Cloud, incluindo o código de acesso gerado e os dispositivos atribuídos a ele.
+Interesses relacionados:	RF - Atribuir Dispositivos
+
+Receber Emergência
+Identificador:	Receber Alertas de emergência
+Descrição:	Quando o aplicativo enviar um alerta de Emergência, deve exibir um pop-up informando a ocorrência com os dados do paciente.
+Interesses relacionados:	RF - Comunicar Emergência
+
+Confirmar Agendamentos
+Identificador:	Confirmar Agendamentos
+Descrição:	Quando o aplicativo enviar um evento de agendamento, o sistema deve alertar sobre a solicitação e deixar pendente na tela de agendamentos.
+Interesses relacionados:	RF - Agendamentos
 
 
 ## Requisitos Não Funcionais<br/>
