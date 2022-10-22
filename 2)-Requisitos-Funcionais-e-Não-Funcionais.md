@@ -91,31 +91,36 @@ Os agendamentos realizados pelo aplicativo, já devem constar nos lembretes auto
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp; Esses requisitos são apenas para análise da integração entre os sistemas, uma vez que as personalizações são de responsabilidade do seu desenvolvedor.<br/>
 <br/>
 
-Cadastro de Dispositivos
-Identificador:	Cadastrar Dispositivos de monitoramento
-Descrição:	Cadastrar todos os dispositivos de monitoramento para que esses possam ser atribuídos aos pacientes.
-Os cadastros devem conter, além da marca e do modelo, o código único de cada dispositivo (IMEI) e o Mac Address do Bluetooth, salvando esses dados no Banco de dados cloud.
-Interesses relacionados:	RF - Atribuir Dispositivos
+> ### Cadastro de Dispositivos
+> **Identificador:**	Cadastrar Dispositivos de monitoramento<br/>
+> **Descrição:**	Cadastrar todos os dispositivos de monitoramento para que esses possam ser atribuídos aos pacientes.<br/>
+Os cadastros devem conter, além da marca e do modelo, o código único de cada dispositivo (IMEI) e o Mac Address do Bluetooth, salvando esses dados no Banco de dados cloud.<br/>
+> **Interesses relacionados:**	RF - Atribuir Dispositivos<br/>
+<br/>
 
-Atribuir Dispositivos
-Identificador:	Atribuir Dispositivos aos pacientes
-Descrição:	Atribuir os dispositivos cadastrados aos pacientes e gerar o código de acesso para o aplicativo
-Interesses relacionados:	RF - Cadastro de Dispositivos e RF - Identificação
+> ### Atribuir Dispositivos
+> **Identificador:**	Atribuir Dispositivos aos pacientes<br/>
+> **Descrição:**	Atribuir os dispositivos cadastrados aos pacientes e gerar o código de acesso para o aplicativo<br/>
+> **Interesses relacionados:**	RF - Cadastro de Dispositivos e RF - Identificação<br/>
+<br/>
 
-Enviar dados para cloud
-Identificador:	Enviar dados para o Banco de Dados cloud
-Descrição:	Ao atribuir os dispositivos para um paciente, os dados básicos do paciente devem ser enviados para o Banco de dados Cloud, incluindo o código de acesso gerado e os dispositivos atribuídos a ele.
-Interesses relacionados:	RF - Atribuir Dispositivos
+> ### Enviar dados para cloud
+> **Identificador:**	Enviar dados para o Banco de Dados cloud<br/>
+> **Descrição:**	Ao atribuir os dispositivos para um paciente, os dados básicos do paciente devem ser enviados para o Banco de dados Cloud, incluindo o código de acesso gerado e os dispositivos atribuídos a ele.<br/>
+> **Interesses relacionados:**	RF - Atribuir Dispositivos<br/>
+<br/>
 
-Receber Emergência
-Identificador:	Receber Alertas de emergência
-Descrição:	Quando o aplicativo enviar um alerta de Emergência, deve exibir um pop-up informando a ocorrência com os dados do paciente.
-Interesses relacionados:	RF - Comunicar Emergência
+> ### Receber Emergência
+> **Identificador:**	Receber Alertas de emergência<br/>
+> **Descrição:**	Quando o aplicativo enviar um alerta de Emergência, deve exibir um pop-up informando a ocorrência com os dados do paciente.<br/>
+> **Interesses relacionados:**	RF - Comunicar Emergência<br/>
+<br/>
 
-Confirmar Agendamentos
-Identificador:	Confirmar Agendamentos
-Descrição:	Quando o aplicativo enviar um evento de agendamento, o sistema deve alertar sobre a solicitação e deixar pendente na tela de agendamentos.
-Interesses relacionados:	RF - Agendamentos
+> ### Confirmar Agendamentos
+> **Identificador:**	Confirmar Agendamentos<br/>
+> **Descrição:**	Quando o aplicativo enviar um evento de agendamento, o sistema deve alertar sobre a solicitação e deixar pendente na tela de agendamentos.<br/>
+> **Interesses relacionados:**	RF - Agendamentos<br/>
+<br/>
 
 
 ## Requisitos Não Funcionais<br/>
