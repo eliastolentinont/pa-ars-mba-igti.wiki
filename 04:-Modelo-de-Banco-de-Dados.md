@@ -7,9 +7,7 @@
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp; Aplicando-se o checklist, foi apontado que o modelo mais indicado para utilizar no desenvolvimento do sistema é um Banco de dados **Documental**.<br/>
 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp; Esse modelo de Banco de dados é do tipo **NoSQL**, que tem como algumas vantagens a flexibilidade, onde cada documento pode possuir campos diferentes, e a escalabilidade, que permite serem armazenados em clusters de hardware.<br/>
-![image](https://user-images.githubusercontent.com/97892626/197361581-6ff7e81c-c1d1-49c9-a3aa-5647b693eaa4.png)
-
-<br/>
+![image](https://user-images.githubusercontent.com/97892626/197361581-6ff7e81c-c1d1-49c9-a3aa-5647b693eaa4.png)<br/>
 
 ## Conclusão
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp; Comparando as opções desse modelo de banco de dados, temos o *MongoDB*, o *Azure Cosmos DB*, e o *DynamoDB* da AWS.<br/>
