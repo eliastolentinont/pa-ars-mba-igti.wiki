@@ -3,4 +3,7 @@
 ## MONITORAMENTO REMOTO DE PACIENTES
 ### Projeto Aplicado do MBA de Arquitetura de Software - IGTI
 **Elias Tolentino de Almeida Neto**<br/>
-Outubro de 2022
+Outubro de 2022<br/>
+<br/>
+
+[O projeto](https://github.com/eliastolentinont/pa-ars-mba-igti/wiki/1)---O-projeto)
