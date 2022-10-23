@@ -15,4 +15,4 @@
 Tanto a “Velocidade de desenvolvimento” quanto “Curva de aprendizado” foram decisores arquiteturais a parte, pois assim como no requisito “Fornecedor Cloud”, foi considerado o conhecimento dos profissionais que fazem parte do time de desenvolvimento, no qual 85% têm maior experiência com a Azure.<br/>
 
 ## Resultado
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; E dessa forma o provedor que obteve a maior pontuação foi a Azure, com 12 pontos, a qual irá hospedar os ambientes de Desenvolvimento, Homologação e Produção.
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; Após a soma de todos os requisitos, o provedor que obteve a maior pontuação foi a Azure, com 12 pontos, a qual irá hospedar os ambientes de Desenvolvimento, Homologação e Produção.
