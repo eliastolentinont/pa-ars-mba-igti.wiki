@@ -198,7 +198,8 @@ Os cadastros devem conter, além da marca e do modelo, o código único de cada 
 <br/>
 
 ## Conclusão
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; Conforme o levantamento realizado com o cliente, os Requisitos Funcionais elencados foram:
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; Conforme o levantamento realizado com o cliente, os **Requisitos Funcionais** elencados foram:
+### Aplicativos
 * Permissões para o aplicativo
 * Identificação do paciente
 * Emparelhar dispositivos
@@ -211,9 +212,16 @@ Os cadastros devem conter, além da marca e do modelo, o código único de cada 
 * Comunicar problema de conexão com os dispositivos
 * Agendamentos com a Clínica.
 * Alertas para medicamentos e agendamentos<br/>
+### Sistema da clínica
+* Cadastrar Dispositivos de monitoramento<br/>
+* Atribuir Dispositivos aos pacientes<br/>
+* Enviar dados para o Banco de Dados cloud<br/>
+* Receber Alertas de emergência<br/>
+* Confirmar Agendamentos<br/>
+* Ler dados de Monitoramento dos Pacientes<br/>
 <br/>
 
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; E os requisitos Não Funcionais levantados apresentaram a necessidade de atenção para os seguintes atributos:
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; E os **Requisitos Não Funcionais** levantados apresentaram a necessidade de atenção para os seguintes atributos:
 * Desempenho
 * Compatibilidade
 * Manutenibilidade
