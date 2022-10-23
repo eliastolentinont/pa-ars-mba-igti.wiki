@@ -17,6 +17,6 @@ Para esse projeto será considerado o desenvolvimento de um MVP para ser testado
 
 ## Sumário
 
-&nbsp;&nbsp;&nbsp; 1. **[O projeto](https://github.com/eliastolentinont/pa-ars-mba-igti/wiki/O-projeto)**<br/>
-&nbsp;&nbsp;&nbsp; 2. [Requisitos Funcionais e Não Funcionais](https://github.com/eliastolentinont/pa-ars-mba-igti/wiki/Requisitos-Funcionais-e-N%C3%A3o-Funcionais)<br/>
-&nbsp;&nbsp;&nbsp; 3. 
+&nbsp;&nbsp;&nbsp; 1. **[Home](https://github.com/eliastolentinont/pa-ars-mba-igti/wiki/Home)**<br/>
+&nbsp;&nbsp;&nbsp; 2. [Requisitos Funcionais e Não Funcionais](https://github.com/eliastolentinont/pa-ars-mba-igti/wiki/02:-Requisitos-Funcionais-e-N%C3%A3o-Funcionais)<br/>
+&nbsp;&nbsp;&nbsp; 3. [Estilo arquitetural](https://github.com/eliastolentinont/pa-ars-mba-igti/wiki/03:-Estilo-arquitetural)<br/>
