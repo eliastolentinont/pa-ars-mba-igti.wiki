@@ -17,7 +17,7 @@ Para esse projeto será considerado o desenvolvimento de um MVP para ser testado
 
 ## Sumário
 
-&nbsp;&nbsp;&nbsp; 01. **[Home](https://github.com/eliastolentinont/pa-ars-mba-igti/wiki/Home)**<br/>
+&nbsp;&nbsp;&nbsp; 01. **[Home](https://github.com/eliastolentinont/pa-ars-mba-igti/wiki)**<br/>
 &nbsp;&nbsp;&nbsp; 02. [Requisitos Funcionais e Não Funcionais](https://github.com/eliastolentinont/pa-ars-mba-igti/wiki/02:-Requisitos-Funcionais-e-N%C3%A3o-Funcionais)<br/>
 &nbsp;&nbsp;&nbsp; 03. [Estilo arquitetural](https://github.com/eliastolentinont/pa-ars-mba-igti/wiki/03:-Estilo-arquitetural)<br/>
 &nbsp;&nbsp;&nbsp; 04. [Modelo de Banco de Dados](https://github.com/eliastolentinont/pa-ars-mba-igti/wiki/04:-Modelo-de-Banco-de-Dados)<br/>
