@@ -2,5 +2,5 @@
 # SAÚDE ONLINE
 ## MONITORAMENTO REMOTO DE PACIENTES
 ### Projeto Aplicado do MBA de Arquitetura de Software - IGTI
-Elias Tolentino de Almeida Neto
+**Elias Tolentino de Almeida Neto**<br/>
 Outubro de 2022
