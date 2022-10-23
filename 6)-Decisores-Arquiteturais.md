@@ -7,22 +7,17 @@
 * **Consequências:** O que se torna mais fácil ou mais difícil de fazer por causa dessa mudança?<br/>
 <br/>
 
-> ### Permissões para o App
-> **Identificador:**	Permissões para o aplicativo<br/>
-> **Descrição:**	No primeiro acesso deve-se solicitar autorização para acessar o Bluetooth, Fazer chamadas telefônicas e Enviar mensagens, sendo que o primeiro é obrigatório, e, não autorizando, o aplicativo não abre, já os demais apenas irá informar que ninguém será comunicado em caso de emergência.<br/>
-> **Interesses relacionados:**	RF - Emparelhar<br/>
-<br/>
-
 > ### Permissões para o aplicativo
 > **Status**<br/>
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp; Aceito<br/>
 > **Contexto**<br/>
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp; É necessário solicitar autorização para acessar o Bluetooth, a Localização (GPS), Fazer chamadas telefônicas, Enviar mensagens e Exibir Notificações, para que seja possível usar o aplicativo e também usufruir de todas as suas funcionalidades.<br/>
 > **Decisões**<br/>
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; Será verificado se as permissões descritas foram concedidas ao iniciar o aplicativo, pois em caso contrário serão tomadas as seguintes medidas:<br/>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; Será verificado se as permissões descritas foram concedidas ao iniciar o aplicativo, pois em caso contrário serão tomadas as seguintes medidas:
 > * Caso o acesso ao Bluetooth seja negado, o usuário será avisado de que não poderá prosseguir se não autorizar e o aplicativo será encerrado;<br/>
 > * Já se o acesso a Localização (GPS) for negado, o usuário será avisado de que não será possível ligar para emergência e nem informar sua localização aos contatos;<br/>
-> * E caso o acesso a Fazer chamadas telefônica, Enviar mensagens ou Exibir Notificações sejam negados, o usuário será avisado que ninguém será comunicado em caso de emergência e nem haverá notificação.<br/><br/>
+> * E caso o acesso a Fazer chamadas telefônica, Enviar mensagens ou Exibir Notificações sejam negados, o usuário será avisado que ninguém será comunicado em caso de emergência e nem haverá notificação.<br/>
+>
 > **Consequências**<br/>
 É necessário ter um conhecimento avançado de permissões dos sistemas Android e iOS para garantir a verificação correta das permissões.<br/>
 <br/>
